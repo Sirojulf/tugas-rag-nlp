@@ -18,11 +18,11 @@ groq_client = Groq(api_key=os.getenv("GROQ_API_KEY"))
 # KONFIGURASI INTI (5 TUNABLE PARAMETER)
 # -----------------------------
 # 1) Ukuran chunk 
-CHUNK_SIZE = 300
+CHUNK_SIZE = 100
 # 2) Banyaknya kandidat awal dari vector search
-TOP_K_INITIAL = 20
+TOP_K_INITIAL = 10
 # 3) Jumlah konteks 
-FINAL_TOP_M = 5
+FINAL_TOP_M = 10
 # 4) Reranker (Cross-Encoder) 
 USE_RERANKER = True
 # 5) Temperatur generasi 
